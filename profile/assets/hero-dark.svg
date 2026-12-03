@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title">
+<title id="title">Kasi. Velocity, compiled. A PHP 8.5 framework: everything reflective happens at build time, and production runs static, typed PHP.</title>
+<defs>
+<style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+    .r { animation: rise .7s cubic-bezier(.2, .7, .2, 1) backwards; }
+    .d1 { animation-delay: .12s; } .d2 { animation-delay: .21s; } .d3 { animation-delay: .30s; }
+    .d4 { animation-delay: .39s; } .d5 { animation-delay: .48s; }
+    @keyframes rise { from { transform: translateY(14px); } }
+    .glow { animation: breathe 8s ease-in-out infinite alternate; }
+    @keyframes breathe { from { opacity: .7; } to { opacity: 1; } }
+    .s1 { stroke-dasharray: 80 220; animation: f1 2.4s linear infinite; }
+    .s2 { stroke-dasharray: 40 160; animation: f2 3.1s linear infinite; }
+    .s3 { stroke-dasharray: 120 260; animation: f3 3.8s linear infinite; }
+    @keyframes f1 { to { stroke-dashoffset: -300; } }
+    @keyframes f2 { to { stroke-dashoffset: -200; } }
+    @keyframes f3 { to { stroke-dashoffset: -380; } }
+    .kicker { font-size: 18px; font-weight: 600; letter-spacing: .2em; }
+    .headline { font-size: 84px; font-weight: 800; letter-spacing: -.035em; }
+    .lead { font-size: 26px; }
+    .def { font-size: 20px; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<clipPath id="card"><rect width="1280" height="480" rx="24"/></clipPath>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+  <path d="M40 .5H.5V40" fill="none" stroke="#364153" stroke-opacity=".22"/>
+</pattern>
+<radialGradient id="gridfade" cx="576.0" cy="192.0" r="720" fx="576.0" fy="192.0" gradientUnits="userSpaceOnUse" gradientTransform="translate(576.0 192.0) scale(1 0.4583333333333333) translate(-576.0 -192.0)">
+  <stop offset="0.2" stop-color="#fff"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</radialGradient>
+<mask id="gridmask"><rect width="1280" height="480" fill="url(#gridfade)"/></mask>
+<radialGradient id="glow" cx="1150" cy="40" r="460" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#00bdea" stop-opacity=".16"/>
+  <stop offset="1" stop-color="#00bdea" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="word" gradientUnits="userSpaceOnUse" x1="400" y1="0" x2="770" y2="0">
+  <stop offset="0" stop-color="#9cf0ff"/>
+  <stop offset=".45" stop-color="#0ed3ff"/>
+  <stop offset="1" stop-color="#0295c4"/>
+</linearGradient>
+<linearGradient id="speed" gradientUnits="userSpaceOnUse" x1="640" y1="0" x2="1240" y2="0">
+  <stop offset="0" stop-color="#00bdea" stop-opacity="0"/>
+  <stop offset=".3" stop-color="#00bdea"/>
+  <stop offset="1" stop-color="#0ed3ff"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1280" height="480" fill="#030712"/>
+  <rect width="1280" height="480" fill="url(#grid)" mask="url(#gridmask)"/>
+  <rect class="glow" width="1280" height="480" fill="url(#glow)"/>
+  <g opacity=".045">
+<svg x="820" y="60" width="600" height="387.26" viewBox="0 0 3486 2250" fill-rule="evenodd" clip-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2">
+  <path fill="#f3f4f6" fill-rule="nonzero" d="M1987.79 1763.6c0 268.594-217.719 486.313-486.303 486.313-268.569 0-486.3-217.719-486.3-486.313 0-268.562 217.731-486.281 486.3-486.281 268.584 0 486.303 217.719 486.303 486.281"/>
+  <g fill="#99a1af" fill-rule="nonzero">
+    <path d="M1834.76 1775.07c0 184.719-149.749 334.437-334.468 334.437-184.728 0-334.475-149.718-334.475-334.437 0-184.75 149.747-334.469 334.475-334.469 184.719 0 334.468 149.719 334.468 334.469"/>
+    <path d="M1383.59 1694.63 3011.48 156.07l-1445.51 1721-182.388-182.438Z"/>
+  </g>
+  <path fill="#00bdea" fill-rule="nonzero" d="M1418.15 29.502C957.675 114.252 559.597 375.69 296.23 740.69l64.882 64.062c250.303-268.469 598.79-444.562 988.703-471l68.331-304.25Zm1031.08 517.563 259.438-262.75c-281.313-181.625-617-286.469-977-284.281-57.503.375-114.375 3.625-170.472 9.312l-72.213 321.344c323.435 7.906 621.528 118.937 862.497 301.312zM0 1407.28h18.956c52.991-183.341 140.069-352.25 254.181-499.313l-53.259-52.563C117.553 1023.248 42.419 1209.248 0 1407.28m2889.95-988.652L2562.7 826.502c147.562 164.657 258.969 362.344 322 580.782h600.688c-84.313-393.594-298.563-738.625-595.438-988.656"/>
+  <text x="3178.24" y="429.292" fill="#fff" font-family="&quot;Arial-BoldMT&quot;,&quot;Arial&quot;,sans-serif" font-size="125" font-weight="700">TM</text>
+</svg>
+  </g>
+  <g fill="none" stroke="url(#speed)" stroke-width="2" stroke-linecap="round" opacity=".35">
+    <path class="s1" d="M640 230H1240"/>
+    <path class="s2" d="M640 300H1240"/>
+    <path class="s3" d="M640 370H1240"/>
+  </g>
+</g>
+<rect x=".5" y=".5" width="1279" height="479" rx="23.5" fill="none" stroke="#1e2939"/>
+<g class="r">
+<svg x="80" y="64" width="280" height="50.4" viewBox="0 0 4000 720" fill-rule="evenodd" clip-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2">
+  <path fill="#f3f4f6" fill-rule="nonzero" d="M3526.6 544.072c0 77.835-63.154 140.928-141.061 140.928-77.904 0-141.061-63.093-141.061-140.928 0-77.827 63.157-140.919 141.061-140.919 77.907 0 141.061 63.092 141.061 140.919"/>
+  <g fill="#99a1af" fill-rule="nonzero">
+    <path d="M3482.21 547.395c0 53.53-43.437 96.917-97.019 96.917s-97.02-43.387-97.02-96.917c0-53.538 43.437-96.925 97.02-96.925s97.019 43.387 97.019 96.925"/>
+    <path d="m3351.34 524.085 472.2-445.859-419.296 498.728z"/>
+  </g>
+  <path fill="#00bdea" fill-rule="nonzero" d="M3361.36 41.55c-133.569 24.559-249.039 100.321-325.432 206.094l18.82 18.565c72.605-77.8 173.69-128.83 286.791-136.491zm299.08 149.984 75.255-76.143c-81.6-52.633-178.972-83.015-283.397-82.381-16.68.108-33.177 1.05-49.448 2.698l-20.947 93.123c93.818 2.291 180.285 34.466 250.183 87.317zM2950 440.816h5.499c15.371-53.13 40.629-102.078 73.729-144.695l-15.448-15.233A513.5 513.5 0 0 0 2950 440.816m838.28-286.502-94.924 118.198c42.803 47.715 75.118 105.003 93.402 168.304h174.24c-24.456-114.059-86.604-214.046-172.718-286.502"/>
+  <text x="3869.38" y="154.594" fill="#fff" font-family="&quot;Arial-BoldMT&quot;,&quot;Arial&quot;,sans-serif" font-size="66.731" font-weight="700" transform="matrix(1 0 0 .999 0 -.132)">TM</text>
+  <g fill-rule="nonzero">
+    <path fill="#00bdea" d="m619.561 370.448 155.733 236.696H577.263L445.137 384.548l-93.995 221.421-174.638.641 118.241-278.566 174.104.534 302.599-210.741h212.664zm-136.186-75.943L359.473 175.729l24.46-57.678 174.104.427-74.768 176.027z"/>
+    <path fill="#f3f4f6" d="m1535.16 606.397-167.161-.214-8.545-53.833h-279.955l-51.697 52.338s-75.303 1.709-203.905 1.709l268.206-269.701 200.593.64-97.412 98.695h145.692l-20.188-127.213-102.219-99.229 91.217-91.752h138.75zm723.76-187.99c2.99 38.666-11.216 76.478-36.851 105.531-42.404 47.852-112.687 81.925-178.056 81.925h-455.447l54.26-127.855h413.15c15.274 0 32.258 1.816 43.793-18.799 1.389-2.563 3.205-6.302 4.273-8.865 7.797-22.965-24.033-26.81-24.14-26.81l-312.853-48.172c-41.977-6.409-71.351-47.105-61.203-88.334.747-3.098 1.709-6.195 2.99-9.079l1.816-4.914h166.841l245.668 31.724c105.638 13.672 132.234 69 135.759 113.541zm-360.278-176.24-129.136-124.33h554.249l-52.872 124.437h-372.241zM2395.1 337.23l174.105.534-113.008 268.205h-175.172L2395.1 337.336zm267.459-219.393-78.935 185.96-123.902-118.668 28.519-67.185h174.318z"/>
+  </g>
+</svg>
+</g>
+<g class="r d1">
+  <rect x="80" y="160" width="36" height="2" rx="1" fill="#00bdea"/>
+  <text class="mono kicker" x="132" y="168" fill="#0ed3ff">A PHP 8.5 FRAMEWORK</text>
+</g>
+<g class="r d2">
+  <text class="sans headline" x="76" y="262"><tspan fill="#f9fafb">Velocity,</tspan><tspan fill="url(#word)"> compiled.</tspan></text>
+</g>
+<g class="r d3">
+  <text class="sans lead" x="80" y="318" fill="#99a1af">Everything reflective happens at build time.</text>
+  <text class="sans lead" x="80" y="354" fill="#99a1af">Production runs static, typed PHP.</text>
+</g>
+<g class="r d4">
+  <text class="mono def" x="80" y="414"><tspan fill="#0ed3ff" font-weight="600" font-size="22">kasi</tspan><tspan fill="#6a7282" dx="16">/ˈka.si/</tspan><tspan fill="#6a7282" dx="14">·</tspan><tspan fill="#6a7282" dx="14">Swahili: speed, velocity</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title">
+<title id="title">The instrument is back. Kasi, velocity compiled.</title>
+<defs>
+<style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+    .glow { animation: pulse 7s ease-in-out infinite alternate; }
+    @keyframes pulse { from { opacity: .65; } to { opacity: 1; } }
+    .icon { transform-origin: 640px 86px; animation: pop .8s cubic-bezier(.2, .7, .2, 1) backwards; }
+    @keyframes pop { from { transform: scale(.96); } }
+    .r { animation: rise .7s cubic-bezier(.2, .7, .2, 1) backwards; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .3s; }
+    @keyframes rise { from { transform: translateY(10px); } }
+    .headline { font-size: 52px; font-weight: 800; letter-spacing: -.035em; }
+    .sub { font-size: 17px; font-weight: 500; letter-spacing: .3em; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<clipPath id="card"><rect width="1280" height="300" rx="24"/></clipPath>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+  <path d="M40 .5H.5V40" fill="none" stroke="#d1d5dc" stroke-opacity=".45"/>
+</pattern>
+<radialGradient id="gridfade" cx="640" cy="150" r="560" fx="640" fy="150" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 150) scale(1 0.35714285714285715) translate(-640 -150)">
+  <stop offset="0.1" stop-color="#fff"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</radialGradient>
+<mask id="gridmask"><rect width="1280" height="300" fill="url(#gridfade)"/></mask>
+<radialGradient id="glow" cx="640" cy="96" r="260" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#0ed3ff" stop-opacity=".16"/>
+  <stop offset="1" stop-color="#0ed3ff" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="word" gradientUnits="userSpaceOnUse" x1="735" y1="0" x2="915" y2="0">
+  <stop offset="0" stop-color="#00bdea"/>
+  <stop offset=".45" stop-color="#017ba7"/>
+  <stop offset="1" stop-color="#0e4d6b"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1280" height="300" fill="#f9fafb"/>
+  <rect width="1280" height="300" fill="url(#grid)" mask="url(#gridmask)"/>
+  <rect class="glow" width="1280" height="300" fill="url(#glow)"/>
+</g>
+<rect x=".5" y=".5" width="1279" height="299" rx="23.5" fill="none" stroke="#e5e7eb"/>
+<g class="icon">
+<svg x="575" y="44" width="130" height="83.91" viewBox="0 0 3486 2250" fill-rule="evenodd" clip-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2">
+  <path fill="#4b5563" fill-rule="nonzero" d="M1987.79 1763.6c0 268.594-217.719 486.313-486.303 486.313-268.569 0-486.3-217.719-486.3-486.313 0-268.562 217.731-486.281 486.3-486.281 268.584 0 486.303 217.719 486.303 486.281"/>
+  <g fill="#99a1af" fill-rule="nonzero">
+    <path d="M1834.76 1775.07c0 184.719-149.749 334.437-334.468 334.437-184.728 0-334.475-149.718-334.475-334.437 0-184.75 149.747-334.469 334.475-334.469 184.719 0 334.468 149.719 334.468 334.469"/>
+    <path d="M1383.59 1694.63 3011.48 156.07l-1445.51 1721-182.388-182.438Z"/>
+  </g>
+  <path fill="#00bdea" fill-rule="nonzero" d="M1418.15 29.502C957.675 114.252 559.597 375.69 296.23 740.69l64.882 64.062c250.303-268.469 598.79-444.562 988.703-471l68.331-304.25Zm1031.08 517.563 259.438-262.75c-281.313-181.625-617-286.469-977-284.281-57.503.375-114.375 3.625-170.472 9.312l-72.213 321.344c323.435 7.906 621.528 118.937 862.497 301.312zM0 1407.28h18.956c52.991-183.341 140.069-352.25 254.181-499.313l-53.259-52.563C117.553 1023.248 42.419 1209.248 0 1407.28m2889.95-988.652L2562.7 826.502c147.562 164.657 258.969 362.344 322 580.782h600.688c-84.313-393.594-298.563-738.625-595.438-988.656"/>
+  <text x="3178.24" y="426.167" fill="#4c5563" font-family="&quot;Arial-BoldMT&quot;,&quot;Arial&quot;,sans-serif" font-size="125" font-weight="700">TM</text>
+</svg>
+</g>
+<g class="r d1">
+  <text class="sans headline" x="640" y="220" text-anchor="middle"><tspan fill="#030712">The instrument</tspan><tspan fill="url(#word)"> is back.</tspan></text>
+</g>
+<g class="r d2">
+  <text class="mono sub" x="645" y="262" text-anchor="middle" fill="#6a7282" xml:space="preserve">KASI  ·  VELOCITY, COMPILED</text>
+</g>
+</svg>

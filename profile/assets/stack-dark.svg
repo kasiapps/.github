@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="112" viewBox="0 0 1280 112" role="img" aria-labelledby="title">
+<title id="title">The stack: PHP 8.5, FrankenPHP, Inertia 3, Vue, shadcn-vue, Tailwind 4, Bun, Pest, PHPStan max.</title>
+<defs>
+<style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+    .pill { animation: fade .5s ease-out backwards; }
+    @keyframes fade { from { transform: translateY(6px); } }
+    .kicker { font-size: 18px; font-weight: 600; letter-spacing: .16em; }
+    .p { font-size: 18px; font-weight: 500; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<clipPath id="card"><rect width="1280" height="112" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#card)"><rect width="1280" height="112" fill="#030712"/></g>
+<rect x=".5" y=".5" width="1279" height="111" rx="19.5" fill="none" stroke="#1e2939"/>
+<text class="mono kicker" x="40" y="62.5" fill="#0ed3ff">THE STACK</text>
+<path d="M190.5 40V72" stroke="#364153"/>
+<g class="pill" style="animation-delay: 0.10s"><rect x="210" y="37" width="98" height="38" rx="10" fill="#017ba7" fill-opacity=".25" stroke="#00bdea" stroke-opacity=".5"/><text class="mono p" x="259.0" y="62.5" text-anchor="middle" fill="#9cf0ff">PHP 8.5</text></g>
+<g class="pill" style="animation-delay: 0.16s"><rect x="316" y="37" width="130" height="38" rx="10" fill="#101828" fill-opacity="1" stroke="#1e2939"/><text class="mono p" x="381.0" y="62.5" text-anchor="middle" fill="#e5e7eb">FrankenPHP</text></g>
+<g class="pill" style="animation-delay: 0.22s"><rect x="454" y="37" width="119" height="38" rx="10" fill="#101828" fill-opacity="1" stroke="#1e2939"/><text class="mono p" x="513.5" y="62.5" text-anchor="middle" fill="#e5e7eb">Inertia 3</text></g>
+<g class="pill" style="animation-delay: 0.28s"><rect x="581" y="37" width="54" height="38" rx="10" fill="#101828" fill-opacity="1" stroke="#1e2939"/><text class="mono p" x="608.0" y="62.5" text-anchor="middle" fill="#e5e7eb">Vue</text></g>
+<g class="pill" style="animation-delay: 0.34s"><rect x="643" y="37" width="130" height="38" rx="10" fill="#101828" fill-opacity="1" stroke="#1e2939"/><text class="mono p" x="708.0" y="62.5" text-anchor="middle" fill="#e5e7eb">shadcn-vue</text></g>
+<g class="pill" style="animation-delay: 0.40s"><rect x="781" y="37" width="130" height="38" rx="10" fill="#101828" fill-opacity="1" stroke="#1e2939"/><text class="mono p" x="846.0" y="62.5" text-anchor="middle" fill="#e5e7eb">Tailwind 4</text></g>
+<g class="pill" style="animation-delay: 0.46s"><rect x="919" y="37" width="54" height="38" rx="10" fill="#101828" fill-opacity="1" stroke="#1e2939"/><text class="mono p" x="946.0" y="62.5" text-anchor="middle" fill="#e5e7eb">Bun</text></g>
+<g class="pill" style="animation-delay: 0.52s"><rect x="981" y="37" width="65" height="38" rx="10" fill="#101828" fill-opacity="1" stroke="#1e2939"/><text class="mono p" x="1013.5" y="62.5" text-anchor="middle" fill="#e5e7eb">Pest</text></g>
+<g class="pill" style="animation-delay: 0.58s"><rect x="1054" y="37" width="141" height="38" rx="10" fill="#101828" fill-opacity="1" stroke="#1e2939"/><text class="mono p" x="1124.5" y="62.5" text-anchor="middle" fill="#e5e7eb">PHPStan max</text></g>
+</svg>
