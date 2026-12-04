@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title">
-<title id="title">Kasi. Velocity, compiled. A PHP 8.5 framework: everything reflective happens at build time, and production runs static, typed PHP.</title>
+<title id="title">Kasi. A static, typed, compilable PHP framework: everything reflective happens at build time, and production runs static, typed PHP.</title>
 <defs>
 <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -85,7 +85,7 @@
 </g>
 <g class="r d1">
   <rect x="80" y="160" width="36" height="2" rx="1" fill="#00bdea"/>
-  <text class="mono kicker" x="132" y="168" fill="#0ed3ff">A PHP 8.5 FRAMEWORK</text>
+  <text class="mono kicker" x="132" y="168" fill="#0ed3ff">A STATIC, TYPED, COMPILABLE PHP FRAMEWORK</text>
 </g>
 <g class="r d2">
   <text class="sans headline" x="76" y="262"><tspan fill="#f9fafb">Velocity,</tspan><tspan fill="url(#word)"> compiled.</tspan></text>
