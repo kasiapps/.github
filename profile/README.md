@@ -20,7 +20,7 @@
   </picture>
 </p>
 
-With Kasi you declare routes, commands, MCP tools, validation rules and access checks as attributes on your own classes. `kasi build` reads them once and writes plain, typed PHP, so production boots without reflecting on anything. Every route, Data shape and rule has been checked before the first request arrives. If you know Laravel, you can already read a Kasi app. The conveniences are familiar; the glue Laravel works out on every request is written once, by the build.
+With Kasi you declare routes, commands, MCP tools, validation rules and access checks as attributes on your own classes. `kasi build` reads them once and writes plain, typed PHP, so production boots without reflecting on anything. Every route, Data shape and rule has been checked before the first request arrives. If you know Laravel, Tempest, or Symfony, you already know Kasi. The conveniences are familiar; the glue a framework usually works out on every request is written once, by the build.
 
 ## One Data object per use case
 
