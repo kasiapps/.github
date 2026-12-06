@@ -17,7 +17,7 @@ jobs:
           body: |
             Thank you for reporting this issue!
 
-            As Kasi is an open source project, we rely on the community to help us diagnose and fix issues as it is not possible to research and fix every issue reported to us via GitHub.
+            Kasi is a commercial product of Jetstream Labs, LLC, and the Kasi team reviews every issue reported here. To help us diagnose and fix it quickly, please include the steps to reproduce it, the Kasi and PHP versions you use and any error output.
 
             If possible, please make a pull request fixing the issue you have described, along with corresponding tests. All pull requests are promptly reviewed by the Kasi team.
 
